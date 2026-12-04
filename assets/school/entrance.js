@@ -18,7 +18,7 @@ window.schoolBuildingScene = function () {
       <a class="hall-door hall-workcrew" href="work-crew-lab.html"><small>CDC WORK LAB</small><strong>Work Crew Lab</strong><span>Practice a shift →</span></a>
     </div></div>
     <nav class="school-hall-nav" aria-label="School navigation"><button onclick="document.querySelector('#centerScene')?.remove()">← Town Map</button><div><small>TRANSITION TOWN SCHOOL</small><h1>Main hallway</h1></div><div class="school-hall-tools"><button class="school-directory-trigger" onclick="schoolDirectoryDialog()">School Directory</button><a href="pre-ets-session-reports.html">Teacher Reports</a></div></nav>
-    <div class="school-hall-directory school-hall-shortcuts"><span>Choose a door · Swipe to look around</span><div><a class="hall-job-missions-link" href="job-missions.html">JOB MISSIONS — READY FOR WORK!</a><a href="watch-and-learn.html">Watch &amp; Learn</a><a href="transition-mission.html">Transition Mission · 30 careers</a></div></div>`;
+    <div class="school-hall-directory school-hall-shortcuts"><span>Choose a door · Swipe to look around</span><div><a class="hall-job-missions-link" href="job-missions.html">JOB MISSIONS — READY FOR WORK!</a><a href="door-decorating-contest/">Door Decorating Contest</a><a href="watch-and-learn.html">Watch &amp; Learn</a><a href="transition-mission.html">Transition Mission · 30 careers</a></div></div>`;
   document.body.appendChild(scene);
   const pan=scene.querySelector('.school-hall-pan');
   requestAnimationFrame(()=>{pan.scrollLeft=(pan.scrollWidth-pan.clientWidth)/2;});

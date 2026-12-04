@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Door Decorating Contest | Transition Town School</title>
+<style>
+:root{color-scheme:light;--green:#17382e;--cream:#faf5e9;--gold:#ebc879;--red:#8b2638}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--green);font:1rem/1.55 system-ui,sans-serif}
+header{background:var(--green);color:var(--cream);padding:clamp(30px,7vw,80px) 0}
+.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+header a{color:var(--gold);font-weight:700}
+h1,h2{font-family:Georgia,serif;line-height:1.06}
+h1{margin:12px 0 8px;font-size:clamp(2.25rem,7vw,4.8rem)}
+header p{margin:0;color:var(--gold);font-size:1.2rem}
+main{padding:32px 0 50px;display:grid;grid-template-columns:1.45fr 1fr;gap:22px;align-items:start}
+.card{background:white;border:1px solid #ded3be;border-top:4px solid var(--red);border-radius:8px;padding:20px}
+h2{margin:0 0 10px;font-size:1.65rem}
+.card img,video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+video{background:#151c17;object-fit:contain}
+.button{display:inline-block;padding:9px 14px;background:var(--green);color:white;border-radius:5px;text-decoration:none;font-weight:750}
+a:focus-visible,video:focus-visible{outline:3px solid #a85514;outline-offset:4px}
+@media(max-width:720px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="../transition-town.html">Transition Town Map</a>
+<h1>Door Decorating Contest</h1>
+<p>Christmas in Transition Town</p>
+</div></header>
+<main class="wrap">
+<section class="card" aria-labelledby="film">
+<h2 id="film">Watch Christmas in Transition Town</h2>
+<p>2:21</p>
+<video controls playsinline preload="metadata" poster="video-poster.jpg" aria-labelledby="film">
+<source src="christmas-in-transition-town.mp4" type="video/mp4">
+<a href="christmas-in-transition-town.mp4">Open the Christmas video</a>
+</video>
+</section>
+<section class="card" aria-labelledby="university">
+<h2 id="university">Visit Transition Town University</h2>
+<img src="university/campus.jpg" alt="Snow-covered campus with glowing windows and Christmas lights">
+<p>Explore elf-run programs, student housing, clubs, athletics, and sample financial aid.</p>
+<a class="button" href="university/">Open the university</a>
+</section>
+</main>
+</body>
+</html>
